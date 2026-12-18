@@ -11,10 +11,15 @@
 ## Tech
 
 **Languages:** TypeScript · Python · Java · C# · SQL
+
 **Backend:** ASP.NET Core · EF Core · Spring Boot · JPA · REST/OpenAPI
+
 **Frontend:** React · Redux Toolkit
+
 **Data:** PostgreSQL · MySQL · MongoDB · Redis
+
 **Quality & ops:** xUnit · Vitest · Playwright · GitHub Actions · Docker
+
 
 ## Featured work
 
